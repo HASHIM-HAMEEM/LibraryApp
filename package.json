@@ -1,0 +1,12 @@
+{
+  "name": "firebase-test-data",
+  "version": "1.0.0",
+  "description": "A simple script to create test data in Firebase Firestore",
+  "main": "createTestData.js",
+  "scripts": {
+    "start": "node createTestData.js"
+  },
+  "dependencies": {
+    "firebase": "^10.7.1"
+  }
+}
